@@ -19,9 +19,9 @@
 ```
     {
       "data": {
-        "address": direccion,
-        "type": tipo de punto de interes,
-        "recommend": criterio de recomendacion
+        "address":
+        "type":
+        "recommend":
       }
     }
  ```
