@@ -31,3 +31,5 @@
 1. location son las coordenadas (latitud y longitud) del lugar
 1. type sirve para definir que tipos de lugares nos interesa, se acepta "point_of_interest", "university", etc, para ver mas tipos visitar [este link](https://developers.google.com/places/supported_types?hl=es-419)
 1. recommend es el criterio de recomendacion y puede ser "rating" o "distance"
+
+**Nota**: address y location son opcionales en el sentido de que si se omite address se debe poner location y vice versa, pero si o si uno de los dos debe de existir como parametro, en caso de poner ambos se le dara prioridad a address.
