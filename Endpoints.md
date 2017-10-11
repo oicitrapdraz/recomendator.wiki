@@ -1,13 +1,13 @@
 * **/location/search**
 
- Endpoint para obtener varios detalles de algun lugar en especifico, se reciben parametros JSON con el formato:
+ Endpoint para obtener varios detalles de algun lugar en especifico, se reciben parametros JSON con el formato de ejemplo:
 
 ```
-    {
-      "location": {
-        "address":
-      }
-    }
+{
+	"location": {
+		"address": "UTFSM"		
+	}
+}
 ```
 
 **Parametros**:
@@ -20,17 +20,17 @@
 
 * **/location/recommendation**
 
-  Endpoint para retornar una recomendacion, se reciben parametros JSON con el formato:
+  Endpoint para retornar una recomendacion, se reciben parametros JSON con el formato de ejemplo:
 
 ```
-    {
-      "data": {
-        "address":
-        "location":
-        "type":
-        "recommend":
-      }
-    }
+{
+	"data": {
+		"address": "UTFSM,Valparaiso",
+		"location": "-33.04092169999999, -71.59291159999999",
+		"type": "university",
+		"recommend": "rating"
+	}
+}
  ```
 
 **Parametros**:
