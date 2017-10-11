@@ -10,6 +10,8 @@
     }
 ```
 
+**Parametros**:
+
 1. address puede ser tanto una direccion como "San Guillermo 294, Valparaiso" como un string que caracterice un lugar, ejemplo "Universidad Federico Santa Maria"
 
 **Respuesta de ejemplo**:
@@ -30,6 +32,8 @@
       }
     }
  ```
+
+**Parametros**:
 
 1. address puede ser tanto una direccion como "San Guillermo 294, Valparaiso" como un string que caracterice un lugar, ejemplo "Universidad Federico Santa Maria"
 1. location son las coordenadas (latitud y longitud) del lugar
