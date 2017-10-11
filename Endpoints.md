@@ -2,11 +2,11 @@
 
  Endpoint para obtener varios detalles de algun lugar en especifico, se reciben parametros JSON con el formato:
 
-    {
-      "location": {
-        "address":
-      }
-    }
+        {
+          "location": {
+            "address":
+          }
+        }
 
   - address puede ser tanto una direccion como "San Guillermo 294, Valparaiso" como un string que caracterice un lugar, ejemplo "Universidad Federico Santa Maria"
 
