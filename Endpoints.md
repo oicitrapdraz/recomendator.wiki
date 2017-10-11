@@ -44,4 +44,4 @@
 
 **Respuesta de ejemplo**:
 
-![](https://i.imgur.com/undefined.png)
+![](https://i.imgur.com/83uJtWd.png)
