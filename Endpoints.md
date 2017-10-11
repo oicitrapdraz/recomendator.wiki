@@ -20,6 +20,7 @@
     {
       "data": {
         "address":
+        "location":
         "type":
         "recommend":
       }
@@ -27,5 +28,6 @@
  ```
 
 1. address puede ser tanto una direccion como "San Guillermo 294, Valparaiso" como un string que caracterice un lugar, ejemplo "Universidad Federico Santa Maria"
+1. location son las coordenadas (latitud y longitud) del lugar
 1. type sirve para definir que tipos de lugares nos interesa, se acepta "point_of_interest", "university", etc, para ver mas tipos visitar [este link](https://developers.google.com/places/supported_types?hl=es-419)
 1. recommend es el criterio de recomendacion y puede ser "rating" o "distance"
