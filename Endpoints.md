@@ -1,4 +1,4 @@
-* **/location/search**
+* **POST /location/search**
 
  Endpoint para obtener varios detalles de algun lugar en especifico, se reciben parametros JSON con el formato de ejemplo:
 
@@ -18,7 +18,7 @@
 
 ![](https://i.imgur.com/0KgHxLk.png)
 
-* **/location/recommendation**
+* **POST /location/recommendation**
 
   Endpoint para retornar una recomendacion, se reciben parametros JSON con el formato de ejemplo:
 
