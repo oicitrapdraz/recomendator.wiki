@@ -28,7 +28,8 @@
 		"address": "UTFSM,Valparaiso",
 		"location": "-33.04092169999999, -71.59291159999999",
 		"type": "university",
-		"recommend": "rating"
+		"recommend": "rating",
+		"radius": 500
 	}
 }
  ```
