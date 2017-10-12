@@ -1,0 +1,1 @@
+Para informacion sobre los endpoints visitar [aqui](https://github.com/oicitrapdraz/recomendator/wiki/Endpoints).
