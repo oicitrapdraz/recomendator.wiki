@@ -1,4 +1,4 @@
-* **POST /location/search**
+* **POST /get_location**
 
  Endpoint para obtener varios detalles de algun lugar en especifico, se reciben parametros JSON con el formato de ejemplo:
 
@@ -14,11 +14,7 @@
 
 1. address puede ser tanto una direccion como "San Guillermo 294, Valparaiso" como un string que caracterice un lugar, ejemplo "Universidad Federico Santa Maria"
 
-**Respuesta de ejemplo**:
-
-![](https://i.imgur.com/0KgHxLk.png)
-
-* **POST /location/recommendation**
+* **POST /get_locations**
 
   Endpoint para retornar una recomendacion, se reciben parametros JSON con el formato de ejemplo:
 
@@ -44,6 +40,26 @@
 
 **Nota**: address y location son opcionales en el sentido de que si se omite address se debe poner location y vice versa, pero si o si uno de los dos debe de existir como parametro, en caso de poner ambos se le dara prioridad a address.
 
-**Respuesta de ejemplo**:
+* **POST /get_recommendation**
 
-![](https://i.imgur.com/83uJtWd.png)
+  Endpoint para retornar una recomendacion, se reciben parametros JSON con el formato de ejemplo:
+
+```
+{
+	"data": {
+                "android_id": "5fg8",
+		"address": "UTFSM,Valparaiso",
+		"location": "-33.04092169999999, -71.59291159999999",
+		"radius": 2500
+	}
+}
+ ```
+
+**Parametros**:
+
+1. android_id sera el id del dispositivo android
+1. address puede ser tanto una direccion como "San Guillermo 294, Valparaiso" como un string que caracterice un lugar, ejemplo "Universidad Federico Santa Maria"
+1. location son las coordenadas (latitud y longitud) del lugar
+1. radius (solo aplicable cuando el criterio de recomendacion es rating) es el radio considerado para realizar la consulta (la unidad usada es metro)
+
+**Nota**: address y location son opcionales en el sentido de que si se omite address se debe poner location y vice versa, pero si o si uno de los dos debe de existir como parametro, en caso de poner ambos se le dara prioridad a address.
