@@ -85,5 +85,3 @@
 1. email sera el email del usuario.
 1. password sera el password ingresado por el usuario.
 1. preferences sera un arreglo de tipos de preferencias separados por una coma, ingresado por el usuario. En caso de que haya una preferencia nueva, se registrara en la BD.
-
-**Nota**: address y location son opcionales en el sentido de que si se omite address se debe poner location y vice versa, pero si o si uno de los dos debe de existir como parametro, en caso de poner ambos se le dara prioridad a address.
