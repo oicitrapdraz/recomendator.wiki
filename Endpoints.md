@@ -62,4 +62,28 @@
 1. location son las coordenadas (latitud y longitud) del lugar
 1. radius (solo aplicable cuando el criterio de recomendacion es rating) es el radio considerado para realizar la consulta (la unidad usada es metro)
 
+* **POST /users**
+
+ Endpoint para registrar un usuario y sus preferencias, se reciben parametros JSON con el formato de ejemplo:
+
+```
+{
+	"user": {
+                "android_id": "5fg8",
+                "name": "Henry Draw",
+                "email": "henry.draw@eeuu.cl",
+                "password": "hola123",
+                "preferences": "point_of_interest,museum,sushi_place"
+	}
+}
+```
+
+**Parametros**:
+
+1. android_id sera el id del dispositivo android.
+1. name sera el nombre del usuario.
+1. email sera el email del usuario.
+1. password sera el password ingresado por el usuario.
+1. preferences sera un arreglo de tipos de preferencias separados por una coma, ingresado por el usuario. En caso de que haya una preferencia nueva, se registrara en la BD.
+
 **Nota**: address y location son opcionales en el sentido de que si se omite address se debe poner location y vice versa, pero si o si uno de los dos debe de existir como parametro, en caso de poner ambos se le dara prioridad a address.
